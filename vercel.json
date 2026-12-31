@@ -34,9 +34,9 @@
   ],
   "redirects": [
     {
-      "source": "/reports/geographic-targeting-overlap.html",
-      "destination": "/reports/geographic-performance-review.html",
-      "permanent": true
+      "source": "/reports/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
